@@ -12,3 +12,9 @@ console.log("message element:",msg)
 function changeHeading(){
       document.getelmentbyid("welcome").innerHTML = "welcome python fullstack
        developers"}
+console.log("message element:",msg)
+   alert("welcome to nriit learning
+    management system ")}
+function changeHeading(){
+      document.getelmentbyid("welcome").innerHTML = "welcome python fullstack
+       developers"}

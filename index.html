@@ -41,6 +41,13 @@
 <body>
     <svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-labelledby="title desc"> <title id="title">NRI University logo</title> <desc id="desc">Orange three-wave emblem at left, stylized NRI letters and university wordmark.</desc> <!-- Background (transparent) --> <defs> <style> .orange{fill:#f36a21} .wordmark{fill:#222; font-family: 'Times New Roman', Times, serif} .smallcaps{fill:#f36a21; font-family: Arial, Helvetica, sans-serif; font-weight:700; letter-spacing:1px} .large-letter{fill:#f36a21; font-family: 'Helvetica Neue', Arial, sans-serif; font-weight:800} </style> </defs> <!-- Left waves --> <g transform="translate(10,18)"> <path class="orange" d="M0 12 C40 2, 80 2, 120 12 L120 28 C80 18, 40 18, 0 28 Z"/> <path class="orange" d="M0 40 C40 30, 80 30, 120 40 L120 56 C80 46, 40 46, 0 56 Z"/> <path class="orange" d="M0 68 C40 58, 80 58, 120 68 L120 84 C80 74, 40 74, 0 84 Z"/> </g> <!-- Stylized R I block --> <g transform="translate(145,6)"> <!-- Large R block background for shape effect --> <rect x="0" y="0" width="110" height="110" fill="none"/> <!-- Letter R using path for a blocky stylized look --> <path class="orange" d="M2 2 H58 A22 22 0 0 1 80 24 V36 A22 22 0 0 1 58 58 H2 V2 Z M18 18 H54 A10 10 0 0 0 54 34 H18 V18 Z M48 60 L86 110 H68 L42 68 V60 Z"/> <!-- Letter I as a solid rectangle --> <rect class="orange" x="120" y="2" width="26" height="110" rx="2"/> </g> <!-- Wordmark text under logo --> <g transform="translate(0,126)"> <text x="140" y="10" class="smallcaps" font-size="12">INSTITUTE OF TECHNOLOGY DEEMED TO BE</text> <text x="140" y="36" class="wordmark" font-size="32">UNIVERSITY</text> </g> </svg>
 </body>
+<p class="welcome" id="welcome">Welcome to NRI University — learning and innovation.</p>
+
+<script>
+document.getElementById("welcome").addEventListener("click", function () {
+    this.innerHTML = "Welcome Python fullstack developers";
+});
+</script>
   
 
 
